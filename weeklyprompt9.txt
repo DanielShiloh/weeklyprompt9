@@ -1,0 +1,9 @@
+Discuss the differences between CSV and JSON data records. What are the best data types for CSV? The best data types for JSON?
+
+CSV (Comma-Separated Values) and JSON (JavaScript Object Notation) are two of the most popular ways to store and share data, but they are built for very different jobs.
+
+CSV is a flat, grid-like format. It organizes information into rows and columns, like a traditional spreadsheet. Because of this structure, CSV is a good choice for working with spreadsheet programs like Microsoft Excel or for moving large amounts of uniform data into traditional databases. It is lightweight, straightforward, and easy to open and read in a basic text editor. However, CSV has a major drawback: it cannot easily handle data with multiple layers or nested relationships. Trying to force complex, connected information into a flat grid often leads to messy data duplication or extra work to keep things straight.
+
+JSON is built for complex information. It uses a hierarchical structure made of key-value pairs and nested lists, which allows it to represent data that has parents, children, and multiple levels. Because of this flexibility, JSON is the standard format for modern web apps, APIs, and SQL databases. It can package a customer profile, a list of their recent orders, and the individual items inside those orders all in one single, organized file.
+
+Choosing between the two depends on the data structure. For simple, uniform lists of numbers and text—like financial transactions or customer contact logs, CSV is usually the fastest and easiest option. If the data has intricate relationships, multi-level structures, or requires deep detail, JSON is preferable.
